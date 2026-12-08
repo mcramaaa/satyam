@@ -39,7 +39,7 @@ const contactInfo = [
     content: "ignbagus17@gmail.com",
     action: "Kirim Email",
     href:
-      "mailto:info@satyamlaw.id?subject=" +
+      "mailto:ignbagus17@gmail.com?subject=" +
       encodeURIComponent("Konsultasi Hukum - Satyam Law Office") +
       "&body=" +
       encodeURIComponent(
